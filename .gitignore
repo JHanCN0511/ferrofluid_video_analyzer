@@ -1,0 +1,102 @@
+# =========================
+# Video / raw data / analysis outputs
+# =========================
+
+# 原始视频文件
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+
+# 分析后的静态图片文件
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.svg
+
+# 分析输出文件夹
+*_analysis/
+*-split_analysis/
+20260430-180825_analysis/
+20260430-2130-split_analysis/
+
+# 如果以后还有类似日期命名的分析文件夹，也会被忽略
+20*_analysis/
+20*-split_analysis/
+*analysis/
+
+
+# =========================
+# Python cache
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# =========================
+# Virtual environments
+# =========================
+
+.venv/
+venv/
+env/
+
+
+# =========================
+# IDE / editor settings
+# =========================
+
+.vscode/
+.idea/
+
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+
+# =========================
+# Temporary / log files
+# =========================
+
+*.log
+*.tmp
+*.temp
+
+# Data and large files
+data/
+dataset/
+datasets/
+raw_data/
+processed_data/
+models/
+checkpoints/
+weights/
+results/
+outputs/
+logs/
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Large ML/data formats
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.csv
+*.parquet
